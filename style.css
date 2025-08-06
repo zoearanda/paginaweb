@@ -1,0 +1,140 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:"Segoe UI", sans-serif;
+    color:#333;
+    background-color:#f9f9f9;
+    scroll-behavior:smooth;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:2rem 0;
+}
+/*NAVBAR*/
+nav{
+    background-color:#8e44ad;
+    position: sticky;
+    top:0;
+    z-index:100;
+}
+.nav-container{
+    display: flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:1rem 0;
+}
+.logo{
+    color:#fff;
+    font-size:1.5rem;
+}
+.nav-links{
+    list-style:none;
+    display:flex;
+    gap:1.5rem;
+}
+.nav-links a{
+    text-decoration: none;
+    color:#fff;
+    font-weight:500;
+    transition:color 0.3s;
+}
+.nav-links a:hover{
+    color:#ffe4ff;
+}
+/*HERO SECTION*/
+.hero{
+    background-color:#fef6ff;
+    padding:3rem 0;
+}
+.hero-content{
+    display:flex;
+    flex-direction:column-reverse;
+    align-items:center;
+    gap:2rem;
+}
+.hero.text{
+    text-align:center;
+}
+.hero h2{
+    font-size:2rem;
+    color:#8e44ad;
+}
+.hero p{
+    margin-top:0.5rem;
+}
+.hero.image img{
+    width:250px;
+    border: radius 50%;
+    object-fit:cover;
+}
+/* ABOUT*/
+.about-content{
+    display:flex;
+    flex-direction:column;
+    gap:1.5rem;
+    align-items:center;
+    text-align:center;
+}
+.about-content img{
+    width:220px;
+    border-radius:15px;
+    object-fit:cover;
+}
+/*SERVICES*/
+.service-grid{
+    display:flex;
+    flex-direction:column;
+    gap:2rem;
+    margin-top:1.5rem;
+}
+.service-box{
+    background-color:#fff;
+    border-radius:10px;
+    padding:1.5rem;
+    box-shadow:02px 8px rgba(0,0,0,0,1);
+}
+.service-box h3 {
+    color:#8e44ad;
+    margin-bottom:0.5rem;
+}
+/*CONTACT*/
+.contact{
+    text-align:center;
+    background-color:#fff;
+    margin-top:2rem;
+    padding:2rem;
+    border: radius 10px;
+}
+/*FOOTER*/
+footer{
+    text-align:center;
+    background-color:#eee;
+    padding:1rem;
+    margin-top:2rem;
+}
+/*RESPONSIVE*/
+@media(min-width:768px){
+    .hero-content{
+        flex-direction:row;
+        justify-content:space-between;
+        text-align:left;
+    }
+    .about-content{
+        flex-direction:row;
+        text-align:left;
+    }
+    .services-grid{
+        flex-direction:row;
+        justify-content:space-between;
+    }
+    .service-box{
+        flex:1;
+    }
+}
